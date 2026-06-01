@@ -1,0 +1,109 @@
+﻿{
+    "schemaVersion":  "repo-map-artifact-branch/v1",
+    "repo":  "sriharshaguthikonda/skip-silence",
+    "generatedAt":  "2026-06-01T06:11:33.6992229Z",
+    "source":  "Repo_maps GitHub footprint publish runner",
+    "publishBranch":  "repo-intel-artifacts",
+    "mapCount":  14,
+    "totalBytes":  3262220,
+    "maps":  [
+                 {
+                     "name":  "command-bar",
+                     "ref":  "refs/remotes/origin/command-bar",
+                     "commit":  "81b282abb2650185ffe88b617bcabafa9526a6e0",
+                     "path":  ".repo-intel/branches/remote-origin/command-bar__81b282abb265/repo-map-full.json",
+                     "bytes":  89319
+                 },
+                 {
+                     "name":  "dynamic-threshold",
+                     "ref":  "refs/remotes/origin/dynamic-threshold",
+                     "commit":  "13a724f8df66e17d8d37bba0aaff57810e16329c",
+                     "path":  ".repo-intel/branches/remote-origin/dynamic-threshold__13a724f8df66/repo-map-full.json",
+                     "bytes":  109758
+                 },
+                 {
+                     "name":  "feat/manifest-v3-migration",
+                     "ref":  "refs/remotes/origin/feat/manifest-v3-migration",
+                     "commit":  "e2abd7688d5769e67db022307fcbbcfa96ce15f3",
+                     "path":  ".repo-intel/branches/remote-origin/feat-manifest-v3-migration__e2abd7688d57/repo-map-full.json",
+                     "bytes":  473181
+                 },
+                 {
+                     "name":  "master",
+                     "ref":  "refs/remotes/origin/master",
+                     "commit":  "80b47230b8f11ac1fa2cd0063d8cf8a3eb5f8b25",
+                     "path":  ".repo-intel/branches/remote-origin/master__80b47230b8f1/repo-map-full.json",
+                     "bytes":  443455
+                 },
+                 {
+                     "name":  "v2-latest",
+                     "ref":  "refs/remotes/origin/v2-latest",
+                     "commit":  "fafed1dcc2ace26dc2da0b61de725864ecc33537",
+                     "path":  ".repo-intel/branches/remote-origin/v2-latest__fafed1dcc2ac/repo-map-full.json",
+                     "bytes":  62194
+                 },
+                 {
+                     "name":  "v4",
+                     "ref":  "refs/remotes/origin/v4",
+                     "commit":  "1af9e8b27f5bf2d46a0c48d5d8b162aa498a2012",
+                     "path":  ".repo-intel/branches/remote-origin/v4__1af9e8b27f5b/repo-map-full.json",
+                     "bytes":  144741
+                 },
+                 {
+                     "name":  "v5-plasmo",
+                     "ref":  "refs/remotes/origin/v5-plasmo",
+                     "commit":  "5bf2fb8572ba7fda0377ca45ee288437be7daf95",
+                     "path":  ".repo-intel/branches/remote-origin/v5-plasmo__5bf2fb8572ba/repo-map-full.json",
+                     "bytes":  284353
+                 },
+                 {
+                     "name":  "command-bar",
+                     "ref":  "refs/remotes/upstream/command-bar",
+                     "commit":  "81b282abb2650185ffe88b617bcabafa9526a6e0",
+                     "path":  ".repo-intel/branches/remote-upstream/command-bar__81b282abb265/repo-map-full.json",
+                     "bytes":  89319
+                 },
+                 {
+                     "name":  "dynamic-threshold",
+                     "ref":  "refs/remotes/upstream/dynamic-threshold",
+                     "commit":  "13a724f8df66e17d8d37bba0aaff57810e16329c",
+                     "path":  ".repo-intel/branches/remote-upstream/dynamic-threshold__13a724f8df66/repo-map-full.json",
+                     "bytes":  109758
+                 },
+                 {
+                     "name":  "feat/manifest-v3-migration",
+                     "ref":  "refs/remotes/upstream/feat/manifest-v3-migration",
+                     "commit":  "e2abd7688d5769e67db022307fcbbcfa96ce15f3",
+                     "path":  ".repo-intel/branches/remote-upstream/feat-manifest-v3-migration__e2abd7688d57/repo-map-full.json",
+                     "bytes":  473181
+                 },
+                 {
+                     "name":  "master",
+                     "ref":  "refs/remotes/upstream/master",
+                     "commit":  "80b47230b8f11ac1fa2cd0063d8cf8a3eb5f8b25",
+                     "path":  ".repo-intel/branches/remote-upstream/master__80b47230b8f1/repo-map-full.json",
+                     "bytes":  443455
+                 },
+                 {
+                     "name":  "v2-latest",
+                     "ref":  "refs/remotes/upstream/v2-latest",
+                     "commit":  "fafed1dcc2ace26dc2da0b61de725864ecc33537",
+                     "path":  ".repo-intel/branches/remote-upstream/v2-latest__fafed1dcc2ac/repo-map-full.json",
+                     "bytes":  62194
+                 },
+                 {
+                     "name":  "v4",
+                     "ref":  "refs/remotes/upstream/v4",
+                     "commit":  "1af9e8b27f5bf2d46a0c48d5d8b162aa498a2012",
+                     "path":  ".repo-intel/branches/remote-upstream/v4__1af9e8b27f5b/repo-map-full.json",
+                     "bytes":  144741
+                 },
+                 {
+                     "name":  "v5-plasmo",
+                     "ref":  "refs/remotes/upstream/v5-plasmo",
+                     "commit":  "5bf2fb8572ba7fda0377ca45ee288437be7daf95",
+                     "path":  ".repo-intel/branches/remote-upstream/v5-plasmo__5bf2fb8572ba/repo-map-full.json",
+                     "bytes":  284353
+                 }
+             ]
+}
